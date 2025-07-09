@@ -1,0 +1,41 @@
+/* Custom styles for react-select */
+.custom-select {
+  width: 300px; /* Adjust the width as needed */
+
+}
+
+/* Control the control component (main box) */
+.custom-select__control {
+  border: 1px solid #0080ff; /* Border similar to Bootstrap */
+  box-shadow: none; /* Remove shadow */
+  background: rgb(255, 0, 0); /* Set background to white */
+  border-radius: .25rem; /* Match Bootstrap's border radius */
+}
+
+/* Dropdown menu styles */
+.custom-select__menu {
+  border: 1px solid #158aff; /* Border for dropdown menu */
+  background: rgb(255, 0, 0); /* Background color for dropdown menu */
+}
+
+/* Option styles */
+.custom-select__option {
+  background: #2d79c5; /* Light background color for options */
+  color: #212529; /* Default text color */
+
+}
+
+/* Hover and selected option styles */
+.custom-select__option--is-focused {
+  background-color: #0279f0; /* Light gray background on hover */
+}
+
+.custom-select__option--is-selected {
+  background-color: #007bff; /* Blue background when selected */
+  color: rgb(221, 0, 0); /* White text color when selected */
+}
+
+/* Placeholder styles */
+.custom-select__placeholder {
+  color: #098afc; /* Placeholder text color */
+}
